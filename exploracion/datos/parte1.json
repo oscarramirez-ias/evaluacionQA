@@ -1,0 +1,57 @@
+{
+  "_nota": "Datos de los casos de la Parte 1 (PLAN-PRUEBAS.md). No usar KLP301-KLP310: están reservadas para la suite de la Parte 2.",
+  "placas": {
+    "CP01_futura": "ABC123",
+    "CP01_prescripcion": "LMN234",
+    "CP02_fin_vigencia": "DFG456",
+    "CP02_inicio_vigencia": "HJK789",
+    "CP03_moto": "MOT45E",
+    "CP04_campos": "FGH417",
+    "CP05_libre": "JKL602",
+    "CP05_con_abierta": "QRS567",
+    "CP06_ciclo": "FGH403",
+    "CP07_radicada": "HYC111",
+    "CP07_en_analisis": "PLQ418",
+    "CP07_pagada": "HYC119",
+    "CP07_objetada": "ABC123",
+    "CP08_a": "GZB430",
+    "CP08_b": "VWX845",
+    "CP09_umbral": "TUV890",
+    "CP09_parcial": "MNP145",
+    "CP10_objecion": "MNP142",
+    "CP12_vehiculo": "ABC123",
+    "CP12_moto": "MOT45E",
+    "CP12_formato_invalido": "AB123",
+    "CP12_sin_poliza": "ZZZ999",
+    "CP11_flota": "POL-FL-2290"
+  },
+  "CP04_invalidos": [
+    { "campo": "descripcion", "valor": "Golpe en el bómper." },
+    { "campo": "descripcion", "valor": "@501" },
+    { "campo": "ciudad", "valor": "B" },
+    { "campo": "ciudad", "valor": "@61" },
+    { "campo": "telefono_contacto", "valor": "2001234567" },
+    { "campo": "telefono_contacto", "valor": "300123456" },
+    { "campo": "telefono_contacto", "valor": "30012345678" },
+    { "campo": "tipo_evento", "valor": "ROBO" }
+  ],
+  "CP04_validos": [
+    { "placa": "fgh417", "tipo_evento": "CHOQUE", "ciudad": "Ca", "descripcion": "Golpe en el bómper.." },
+    { "tipo_evento": "VOLCAMIENTO", "ciudad": "@60", "descripcion": "@500" },
+    { "tipo_evento": "INUNDACION" },
+    { "tipo_evento": "INCENDIO" },
+    { "tipo_evento": "OTRO" }
+  ],
+  "CP09_liquidacion": [
+    { "placa": "TUV890", "valor": 54000000, "tipo_perdida": "PERDIDA_TOTAL", "deducible": 7200000, "indemnizacion": 64800000, "status": 200 },
+    { "placa": "TUV890", "valor": 53999000, "tipo_perdida": "PERDIDA_PARCIAL", "deducible": 5399900, "indemnizacion": 48599100, "status": 200 },
+    { "placa": "MNP145", "valor": 15000000, "tipo_perdida": "PERDIDA_PARCIAL", "deducible": 1500000, "indemnizacion": 13500000, "status": 200 },
+    { "placa": "MNP145", "valor": 10000000, "tipo_perdida": "PERDIDA_PARCIAL", "deducible": 1500000, "indemnizacion": 8500000, "status": 200 },
+    { "placa": "MNP145", "valor": 1500001, "tipo_perdida": "PERDIDA_PARCIAL", "deducible": 1500000, "indemnizacion": 1, "status": 200 },
+    { "placa": "MNP145", "valor": 1500000, "status": 422 }
+  ],
+  "CP10_motivos": {
+    "corto_19": "Daños preexistentes",
+    "limite_20": "Daños preexistentes."
+  }
+}

@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+
+# Salidas de Playwright que se regeneran en cada ejecución
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Trazas de Playwright (pesadas; se regeneran con pnpm run parte1)
+evidencias/**/*.zip
+
+# Credenciales locales (usar .env.example como plantilla)
+.env
+
+# Imagen del sistema bajo prueba entregada por el evaluador (no es un entregable)
+sbp-qa-20261120-8j5w.tar.gz
+sbp-qa-20261120-8j5w/
+
+# Archivos del sistema operativo y del editor
+Thumbs.db
+.DS_Store
+.vscode/

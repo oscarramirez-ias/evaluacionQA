@@ -253,10 +253,116 @@ Inicio: 12:30 · Fin de la Parte 1: 13:19 · Fin: <pendiente>
 - **Tema:** pruebas
 - **Contexto:** hay que ordenar los defectos para el dictamen.
 - **Alternativas consideradas:** severidad técnica (qué tan roto está) o severidad por impacto de negocio.
-- **Decisión:** por impacto de negocio. Críticos: DEF-03 (el auditor cambia estados: control interno) y DEF-04 (paga de más en todos los parciales menores de 15.000.000). Altos: DEF-01, DEF-02 (niegan por trámite) y DEF-05 (paga de menos en el límite). Medios: DEF-06, DEF-07 (accesibilidad).
+- **Decisión:** por impacto de negocio. Críticos: DEF-03 (el auditor cambia estados: control interno) y DEF-04 (paga de más en todos los parciales menores de 15.000.000). Altos: DEF-01, DEF-02 (niegan por trámite) y DEF-05 (paga de menos en el límite). DEF-01 subió a crítico en la Parte 2 (D-32). Medios: DEF-06, DEF-07 (accesibilidad).
 - **Por qué:** el enunciado mide el riesgo con quejas, intereses de mora y pagos.
 - **Consecuencias y trade-offs:** se refinará con la prioridad en DEFECTOS.md (Parte 3).
 - **Dónde se ve:** PLAN-PRUEBAS.md, sección 6.
+
+---
+## Parte 2: Automatización y datos de prueba
+
+### D-24 Qué 8 casos automatizar
+- **Tema:** pruebas
+- **Contexto:** el enunciado pide 4 casos de interfaz y 4 de API, los de mayor riesgo del plan.
+- **Alternativas consideradas:**
+  - Automatizar los casos que pasan (suite verde, buena impresión). Contra: no protege donde está el riesgo.
+  - Automatizar los de nivel 9 (F1 radicación y F2 estados/liquidación) más la bandeja (F3, nivel 6).
+- **Decisión:**
+  - API: API-01 liquidación (CP-09), API-02 permisos por rol (CP-08), API-03 límites de fecha R3/R4/R5 (CP-01/02) y API-04 extemporáneo R6 (CP-03).
+  - Interfaz: UI-01 radicar aviso, UI-02 aprobar y liquidar, UI-03 búsqueda en la bandeja y UI-04 el auditor solo consulta.
+- **Por qué:** la API cubre las reglas de negocio con muchas combinaciones, que en API son rápidas y estables. La interfaz cubre los flujos de punta a punta de cada rol. Los 4 de API están en F1/F2 (nivel 9), que se relacionan con el 62 % de las quejas y con los pagos. UI-03 cubre la búsqueda por póliza colectiva, que genera el 30 % de las consultas en hora pico.
+- **Consecuencias y trade-offs:** CP-02 fin de vigencia (DEF-02) y la prescripción exacta de 2 años no entran, porque las placas KLP no tienen una vigencia que lo permita (D-25). Siguen cubiertos por `pnpm run parte1`.
+- **Dónde se ve:** `tests/api/`, `tests/ui/`, PLAN-PRUEBAS.md (sección 6).
+
+### D-25 Solo placas KLP301-KLP310, una por prueba
+- **Tema:** datos
+- **Contexto:** la suite debe correr dos veces seguidas, en paralelo y en cualquier orden. R7 permite una sola reclamación abierta por placa.
+- **Alternativas consideradas:**
+  - Compartir placas entre pruebas: pocas placas. Contra: dos pruebas en paralelo chocan (409).
+  - Usar también placas no reservadas (LMN234, DFG456) para cubrir R4 fin y R5 2 años. Contra: chocan con pruebas manuales; el enunciado dice que el equipo reservó las KLP para automatización.
+  - Una placa KLP por prueba.
+- **Decisión:** una placa KLP por prueba (KLP301-KLP307), en `datos/suite.json`. UI-03 solo lee la póliza colectiva. KLP308-KLP310 quedan libres.
+- **Por qué:** sin placas compartidas no hay dependencia de orden ni de número de trabajadores.
+- **Consecuencias y trade-offs:** las KLP son vigentes desde el 2026-08-05, así que no hay forma de probar el fin de vigencia (está en el futuro) ni un siniestro de hace 2 años (antes de la vigencia).
+- **Dónde se ve:** `datos/suite.json`.
+
+### D-26 Los defectos conocidos hacen fallar la suite (en rojo) con anotación
+- **Tema:** pruebas
+- **Contexto:** 3 de las 8 pruebas fallan por defectos reales.
+- **Alternativas consideradas:**
+  - `test.fail()`: la suite sale verde mientras el defecto exista y avisa cuando se corrija. Contra: un reporte verde con defectos críticos abiertos confunde y puede llevar a liberar.
+  - `test.skip()`: oculta el defecto. Contra: se pierde la regresión.
+  - Fallar en rojo y anotar el defecto (`anotarDefecto`).
+- **Decisión:** fallar en rojo con una anotación `defecto: DEF-xx` en cada fila afectada.
+- **Por qué:** el dictamen es "no liberar" mientras existan DEF-01, DEF-03 y DEF-04. La suite debe decirlo.
+- **Consecuencias y trade-offs:** la ejecución en CI queda en rojo hasta que se corrijan. Para distinguir un fallo nuevo de uno conocido hay que leer las anotaciones del reporte.
+- **Dónde se ve:** `tests/apoyo/defectos.ts`, columna `defecto` de `datos/suite.json`.
+
+### D-27 Preparar los datos por API y probar la pantalla por interfaz
+- **Tema:** patrón
+- **Contexto:** UI-02 necesita una reclamación EN_ANALISIS y UI-04 una RADICADA.
+- **Alternativas consideradas:** preparar todo desde la interfaz (más lento y frágil; si falla la radicación, falla una prueba que no la estaba probando) o preparar por API y probar solo la pantalla objetivo.
+- **Decisión:** preparación y limpieza por API (`prepararReclamacion`, `liberarPlaca`); la acción bajo prueba se hace en la interfaz.
+- **Por qué:** cada prueba de interfaz falla solo por lo que quiere probar.
+- **Consecuencias y trade-offs:** la radicación por interfaz solo se prueba en UI-01.
+- **Dónde se ve:** `tests/ui/aprobar-reclamacion.spec.ts`, `tests/ui/auditor-solo-consulta.spec.ts`.
+
+### D-28 Page Objects simples
+- **Tema:** patrón
+- **Contexto:** 4 pruebas de interfaz sobre 3 pantallas.
+- **Alternativas consideradas:** selectores dentro de cada prueba (menos archivos, pero los cambios de pantalla se repiten en varias pruebas) o un Page Object por pantalla.
+- **Decisión:** `LoginPage`, `BandejaPage` y `AvisoPage`, con localizadores por rol y etiqueta (`getByRole`, `getByLabel`). `AvisoPage` usa ids porque los campos no tienen etiqueta (DEF-06); el comentario indica que se cambien cuando se corrija.
+- **Por qué:** si cambia una pantalla se corrige un solo archivo, y los localizadores por rol también verifican la accesibilidad.
+- **Consecuencias y trade-offs:** un nivel más de archivos; es poco para 3 pantallas.
+- **Dónde se ve:** `tests/ui/paginas/`.
+
+### D-29 Sin reintentos
+- **Tema:** pruebas
+- **Contexto:** la configuración inicial de Playwright tenía 2 reintentos en CI.
+- **Alternativas consideradas:** reintentos (ocultan fallos intermitentes y triplican el tiempo de las pruebas que fallan por defectos) o 0 reintentos.
+- **Decisión:** `retries: 0`.
+- **Por qué:** las pruebas no dependen de tiempos ni de datos compartidos. Si alguna fallara de forma intermitente, sería un hallazgo y no algo que ocultar.
+- **Consecuencias y trade-offs:** una falla de red puntual en CI deja la corrida en rojo.
+- **Dónde se ve:** `playwright.config.ts`.
+
+### D-30 Solo Chromium en la suite
+- **Tema:** pruebas
+- **Contexto:** el requisito es Chrome, Edge y Firefox, pero la suite corre en cada entrega.
+- **Alternativas consideradas:** los 3 navegadores en la suite (cubre el requisito, pero necesita 2 placas por navegador y Edge en el agente de CI) o solo Chromium.
+- **Decisión:** solo Chromium. La compatibilidad con los 3 navegadores se verificó en la Parte 1 (CP-13 y CP-15 corren en Chrome, Edge y Firefox).
+- **Por qué:** suite más rápida y simple; quedan 3 placas libres.
+- **Consecuencias y trade-offs:** un fallo que solo ocurra en Edge o Firefox no se detecta en cada entrega. Se mitiga con `pnpm run parte1` antes de cada liberación.
+- **Dónde se ve:** `playwright.config.ts`.
+
+### D-31 Workflow de CI con ejecución manual
+- **Tema:** operación
+- **Contexto:** la suite debe poder correr en CI contra un contenedor nuevo y uno usado. La imagen del sistema no está en el repositorio ni en un registro.
+- **Alternativas consideradas:**
+  - Dejar el workflow que creó Playwright: corre en cada push sin contenedor, así que cada commit queda con ✘ roja.
+  - Borrarlo: no rompe nada, pero el requisito de CI queda sin evidencia.
+  - Workflow con `workflow_dispatch`: levanta el contenedor desde una imagen configurable, espera `/api/health`, corre la suite dos veces seguidas y publica los reportes.
+- **Decisión:** la tercera. Las credenciales llegan como secretos y la imagen como variable `SIRA_IMAGEN`.
+- **Por qué:** muestra cómo se cumple el requisito sin generar fallos falsos en cada commit.
+- **Consecuencias y trade-offs:** no se ha ejecutado en GitHub porque falta publicar la imagen. Cuando esté publicada se puede activar en `pull_request`.
+- **Dónde se ve:** `.github/workflows/playwright.yml`.
+
+### D-32 Revisar el hallazgo de DEF-01 en lugar de forzar la prueba a pasar
+- **Tema:** pruebas
+- **Contexto:** API-03 falló en el día de inicio de vigencia de KLP303 (hace 4 meses) con "Aviso fuera de plazo", que es el mensaje de la prescripción.
+- **Alternativas consideradas:** cambiar la fecha de la prueba para que pase o buscar el límite real.
+- **Decisión:** buscar el límite con una búsqueda binaria de fechas sobre MNP145 (placa no reservada, cerrando cada reclamación creada). El sistema acepta 30 días y rechaza 31.
+- **Por qué:** cambia la causa probable de DEF-01. No es un error de un día en el límite de 2 años: el sistema aplica un plazo de 30 días. La severidad sube a crítica.
+- **Consecuencias y trade-offs:** agregué a API-03 la fila "hace 31 días" para que la regresión detecte este defecto. Corregí CP-01 y CP-02 en el plan: la fila "2 años − 1 día" pasó por una razón equivocada.
+- **Dónde se ve:** `tests/api/fechas-radicacion.spec.ts`, PLAN-PRUEBAS.md (CP-01, CP-02, sección 6).
+
+### D-33 Un reporte JSON además del HTML
+- **Tema:** pruebas
+- **Contexto:** hay que leer los resultados en la terminal y en DEFECTOS.md/TRAZABILIDAD.md.
+- **Alternativas consideradas:** solo HTML (hay que abrir el navegador) o HTML más JSON (`test-results/resultados.json`).
+- **Decisión:** HTML más JSON, más `list` en la consola.
+- **Por qué:** el JSON se puede procesar para la trazabilidad.
+- **Consecuencias y trade-offs:** ninguno relevante.
+- **Dónde se ve:** `playwright.config.ts`.
 
 ## Lo que dejé fuera y por qué
 - Concurrencia en R7 (dos avisos simultáneos de la misma placa): requiere una prueba de carrera que no cabe en el tiempo.
@@ -264,6 +370,10 @@ Inicio: 12:30 · Fin de la Parte 1: 13:19 · Fin: <pendiente>
 - Safari/WebKit y móviles: no son requisito.
 - Seguridad avanzada: fuera de alcance según el enunciado.
 
+- En la suite (Parte 2): R4 fin de vigencia y R5 límite exacto de 2 años, porque las placas reservadas no lo permiten (D-25); Edge y Firefox (D-30).
+
 ## Si tuviera más tiempo
+- Pedir al equipo de desarrollo placas reservadas con vigencias antiguas y próximas a vencer para automatizar R4 fin y R5 2 años.
+- Publicar la imagen en un registro y activar el workflow en `pull_request`.
 - Probar la concurrencia de R7 con varias peticiones simultáneas sobre la misma placa.
 - Combinatoria completa rol × transición (R10) en lugar de las combinaciones de mayor riesgo.

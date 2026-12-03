@@ -73,7 +73,8 @@ Convenciones: "POST" = `POST /api/reclamaciones` con token de **asesor1** y cuer
 | LMN234 | hoy − 2 años (2024-12-03) | 201, `extemporaneo: true` |
 
 - **Nota:** LMN234 estaba vigente el 2024-12-02 y el 2024-12-03, así que el rechazo solo puede venir de R5 y no de R4.
-- **Resultado (2026-12-03): FALLA.** Filas 1-3 pasan. Fila 4: hoy − 2 años (2024-12-03) responde **422 "Aviso fuera de plazo"** en lugar de 201. Defecto **DEF-01** (el límite de 2 años se trata como excluido).
+- **Resultado (2026-12-03): FALLA.** Filas 1-3 pasan. Fila 4: hoy − 2 años (2024-12-03) responde **422 "Aviso fuera de plazo"** en lugar de 201. Defecto **DEF-01**.
+- **Actualización (Parte 2):** al automatizar API-03 apareció la causa real. Una búsqueda binaria de fechas sobre MNP145 mostró que el sistema acepta un siniestro de hace 30 días y rechaza uno de hace 31 con el mismo mensaje. El plazo aplicado es de **30 días, no de 2 años**. La fila 3 pasó por una razón equivocada: el rechazo vino del plazo de 30 días y no de la prescripción.
 
 ### CP-02 — Vigencia de la póliza (días de inicio y fin incluidos)
 - **Regla:** R4 · **Riesgo:** F1 · **Técnica:** valores límite
@@ -86,6 +87,7 @@ Convenciones: "POST" = `POST /api/reclamaciones` con token de **asesor1** y cuer
 | HJK789 | inicio − 1 día (2026-11-02) | 422, póliza no vigente |
 
 - **Resultado (2026-12-03): FALLA.** El día de fin (2026-11-23) responde **422 "La póliza POL-AU-10044 no estaba vigente en la fecha del siniestro"** en lugar de 201. Las otras 3 filas pasan; el día de inicio sí se incluye. Defecto **DEF-02**.
+- **Nota (Parte 2):** el día de inicio de HJK789 (2026-11-03) era hace exactamente 30 días. Por eso no lo afectó DEF-01; el día de inicio de una póliza más antigua sí se rechaza por DEF-01 (ver API-03).
 
 ### CP-03 — Marca de aviso extemporáneo (3 días hábiles)
 - **Regla:** R6 (y R1 para motocicleta) · **Riesgo:** F1 · **Técnica:** valores límite
@@ -306,11 +308,24 @@ Convenciones: "POST" = `POST /api/reclamaciones` con token de **asesor1** y cuer
 | CP-14 Rendimiento | F3 | Pendiente (Parte 3, JMeter) | — |
 | CP-15 Accesibilidad | F5 | ✘ Falla (3 navegadores) | DEF-06, DEF-07 |
 
+### Casos automatizados en la suite (Parte 2, `pnpm test`)
+
+| Suite | Caso del plan | Placa | Resultado | Defecto |
+|---|---|---|---|---|
+| API-01 Liquidación | CP-09 | KLP301 | ✘ | DEF-04, DEF-05 |
+| API-02 Permisos por rol | CP-08 | KLP302 | ✘ | DEF-03 |
+| API-03 Límites de fecha (R3, R4, R5) | CP-01, CP-02 | KLP303 | ✘ | DEF-01 |
+| API-04 Extemporáneo | CP-03 | KLP304 | ✔ | — |
+| UI-01 Radicar aviso | CP-03, CP-13 | KLP305 | ✔ | — |
+| UI-02 Aprobar y liquidar | CP-06 | KLP306 | ✔ | — |
+| UI-03 Búsqueda en la bandeja | CP-11 | POL-FL-2290 (lectura) | ✔ | — |
+| UI-04 Auditor solo consulta | CP-08, CP-13 | KLP307 | ✔ | — |
+
 ### Defectos encontrados (detalle completo en DEFECTOS.md, Parte 3)
 
 | Id | Regla | Resumen | Severidad inicial |
 |---|---|---|---|
-| DEF-01 | R5 | Un siniestro de hace exactamente 2 años se rechaza por prescripción (422). | Alta: niega reclamaciones por trámite, el motivo del 62 % de las quejas. |
+| DEF-01 | R5 | Todo siniestro de hace más de 30 días se rechaza con "Aviso fuera de plazo" (422); la regla es 2 años. | Crítica: niega por trámite reclamaciones válidas, el motivo del 62 % de las quejas; contradice el art. 1075 (un aviso tardío no se puede negar por esa causa). |
 | DEF-02 | R4 | Un siniestro en el día de fin de vigencia se rechaza (422); el fin no se incluye. | Alta: misma razón. |
 | DEF-03 | R10 | El AUDITOR puede cambiar estados (DESISTIDA, EN_ANALISIS); debía responder 403. | Crítica: falla de control de acceso; un rol de solo consulta cierra reclamaciones. |
 | DEF-04 | R12 / sección 5 | En pérdida parcial el deducible es siempre el 10 % del estimado; no aplica el mínimo de 1 SMMLV y nunca responde 422 cuando el estimado no supera el deducible. | Crítica: paga de más en todos los siniestros parciales menores de 15.000.000. |

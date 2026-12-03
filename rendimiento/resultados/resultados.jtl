@@ -1,0 +1,503 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796324241541,985,POST /api/sesiones,200,OK,Inicio de sesion (una vez) 1-1,text,true,,247,222,1,1,http://localhost:8080/api/sesiones,978,0,903
+1796324242732,765,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-1,text,true,,13932,225,1,1,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,765,0,4
+1796324243858,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,9423,219,2,2,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,13,0,3
+1796324245052,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,3,3,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324246250,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-4,text,true,,13932,225,4,4,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,2
+1796324247450,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,9369,219,5,5,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,13,0,4
+1796324248655,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,8814,219,6,6,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,15,0,4
+1796324249847,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,8411,219,7,7,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,13,0,3
+1796324251050,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,10746,219,8,8,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,13,0,3
+1796324252254,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,6436,219,9,9,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,11,0,2
+1796324252731,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,6951,219,9,9,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,12,0,2
+1796324253451,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,7873,219,10,10,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,12,0,2
+1796324253858,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,4474,219,10,10,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,12,0,3
+1796324254654,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-11,text,true,,13932,225,11,11,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,3
+1796324255053,370,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,3896,219,11,11,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,369,0,3
+1796324255848,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,7857,219,12,12,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,13,0,4
+1796324256250,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,10408,219,12,12,http://localhost:8080/api/reclamaciones?placa=HYC111&pagina=1&tamano=20,12,0,3
+1796324257048,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,7403,219,13,13,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,12,0,3
+1796324257452,760,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-5,text,true,,13932,225,13,13,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324258246,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,9144,219,14,14,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,12,0,2
+1796324258656,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-6,text,true,,13932,225,14,14,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324259445,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,6495,219,15,15,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,13,0,3
+1796324259847,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,15,15,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324260646,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,6938,219,16,16,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,14,0,4
+1796324261053,10,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,4452,219,16,16,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,10,0,2
+1796324261843,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,7836,219,17,17,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,13,0,3
+1796324262254,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,5011,219,17,17,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,11,0,2
+1796324262731,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-1,text,true,,13932,225,18,18,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324263050,449,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,6951,219,18,18,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,449,0,5
+1796324263451,804,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,19,19,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,803,0,2
+1796324263858,403,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,6002,219,19,19,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,402,0,2
+1796324264245,22,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,10575,219,19,19,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,22,0,3
+1796324264653,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,4516,219,19,19,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,12,0,3
+1796324265052,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,20,20,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324265446,375,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,9061,219,20,20,http://localhost:8080/api/reclamaciones?placa=GZB430&pagina=1&tamano=20,375,0,3
+1796324265848,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,6311,219,20,20,http://localhost:8080/api/reclamaciones?placa=GZB577&pagina=1&tamano=20,12,0,3
+1796324266251,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,6318,219,20,20,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,13,0,3
+1796324266643,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,10746,219,21,21,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,13,0,3
+1796324267048,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,7197,219,21,21,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,13,0,3
+1796324267449,16,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,6408,219,21,21,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,15,0,5
+1796324267843,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,9751,219,22,22,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,11,0,2
+1796324268245,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-14,text,true,,13932,225,22,22,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324268655,358,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,9147,219,22,22,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,358,0,2
+1796324269041,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,4382,219,23,23,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,12,0,3
+1796324269444,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,23,23,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,2
+1796324269845,367,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,4596,219,23,23,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,366,0,2
+1796324270238,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-24,text,true,,13932,225,24,24,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,2
+1796324270647,360,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,7972,219,24,24,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,360,0,4
+1796324271052,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,2127,219,24,24,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,11,0,3
+1796324271440,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,12,0,3
+1796324271844,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,12,0,2
+1796324272257,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,11,0,2
+1796324272733,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-1,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324273049,1201,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-18,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1201,0,4
+1796324273451,806,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,805,0,4
+1796324273857,1157,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1156,0,3
+1796324274245,776,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,10408,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC111&pagina=1&tamano=20,775,0,3
+1796324274654,374,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,373,0,3
+1796324275055,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,12,0,3
+1796324275445,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,12,0,3
+1796324275848,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,11,0,2
+1796324276252,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,12,0,3
+1796324276643,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324277047,365,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,365,0,2
+1796324277451,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,12,0,2
+1796324277842,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,12,0,3
+1796324278245,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,12,0,2
+1796324278654,18,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,18,0,7
+1796324279041,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,4516,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,13,0,3
+1796324279444,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,9897,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,12,0,2
+1796324279847,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,12,0,2
+1796324280239,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,13,0,4
+1796324280645,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,7403,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,11,0,2
+1796324281050,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,11,0,2
+1796324281441,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,13,0,4
+1796324281845,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-17,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324282255,360,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,359,0,2
+1796324282733,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,6495,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,11,0,2
+1796324283051,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,11,0,2
+1796324283453,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,4596,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,12,0,2
+1796324283859,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324284247,1130,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-19,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1130,0,2
+1796324284654,729,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,729,0,2
+1796324285053,1086,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1086,0,3
+1796324285448,698,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,698,0,4
+1796324285848,1055,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1054,0,6
+1796324286251,658,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,657,0,3
+1796324286644,272,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,271,0,3
+1796324287050,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-13,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,4
+1796324287452,368,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,10575,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,368,0,4
+1796324287845,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,11,0,3
+1796324288247,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-14,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,3
+1796324288655,362,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,10408,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC111&pagina=1&tamano=20,361,0,4
+1796324289044,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-23,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324289445,368,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,9061,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB430&pagina=1&tamano=20,367,0,4
+1796324289846,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,12,0,3
+1796324290239,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-24,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324290646,1110,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1110,0,4
+1796324291052,711,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,711,0,2
+1796324291442,1077,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1077,0,3
+1796324291843,681,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,680,0,2
+1796324292253,277,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,277,0,2
+1796324292732,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,12,0,2
+1796324293048,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,9751,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,12,0,3
+1796324293450,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,11,0,2
+1796324293857,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,14,0,3
+1796324294245,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-19,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,3
+1796324294652,362,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,4382,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,362,0,2
+1796324295051,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324295444,375,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,9897,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,375,0,3
+1796324295848,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324296250,1115,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-4,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1115,0,2
+1796324296644,728,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,728,0,3
+1796324297049,330,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,7403,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,329,0,5
+1796324297450,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,12,0,3
+1796324297845,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,12,0,3
+1796324298247,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,13,0,3
+1796324298655,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,13,0,3
+1796324299045,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,12,0,3
+1796324299447,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,6495,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,12,0,3
+1796324299848,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,12,0,3
+1796324300239,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-24,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324300647,361,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,6938,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,360,0,3
+1796324301051,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,14,0,4
+1796324301442,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324301843,367,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,367,0,3
+1796324302253,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,14,0,4
+1796324302730,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,13,0,4
+1796324303048,22,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,21,0,11
+1796324303449,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324303859,357,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,357,0,3
+1796324304244,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,10575,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,12,0,3
+1796324304653,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-11,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324305052,368,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,368,0,2
+1796324305444,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,10408,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC111&pagina=1&tamano=20,12,0,3
+1796324305850,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,10,0,2
+1796324306250,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-4,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324306645,375,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,374,0,2
+1796324307048,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,12,0,2
+1796324307453,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,12,0,2
+1796324307844,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,11,0,2
+1796324308248,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,10746,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,13,0,3
+1796324308654,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,11,0,3
+1796324309046,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,12,0,2
+1796324309444,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,11,0,3
+1796324309848,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,9751,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,12,0,2
+1796324310239,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,11,0,2
+1796324310647,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324311052,363,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,363,0,3
+1796324311444,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324311844,367,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,4516,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,367,0,2
+1796324312255,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-9,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324312732,290,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,290,0,3
+1796324313050,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-18,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324313452,367,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,367,0,3
+1796324313857,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324314246,1128,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-19,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1128,0,2
+1796324314653,1478,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-11,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1477,0,3
+1796324315055,1082,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,1082,0,2
+1796324315445,699,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,699,0,3
+1796324315848,303,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,303,0,2
+1796324316250,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,6495,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,12,0,2
+1796324316643,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,12,0,2
+1796324317048,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,4596,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,12,0,2
+1796324317451,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,6938,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,12,0,3
+1796324317843,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,11,0,1
+1796324318244,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,11,0,3
+1796324318653,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-6,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324319041,381,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,381,0,2
+1796324319446,10,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,10,0,2
+1796324319845,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,12,0,2
+1796324320240,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-24,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324320647,360,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,359,0,2
+1796324321049,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324321440,376,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,376,0,3
+1796324321842,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-17,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324322253,1107,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-9,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1107,0,2
+1796324322732,634,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,633,0,2
+1796324323049,323,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,9061,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB430&pagina=1&tamano=20,323,0,2
+1796324323452,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324323857,363,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,363,0,2
+1796324324244,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,12,0,3
+1796324324653,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,13,0,3
+1796324325053,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,10746,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,12,0,2
+1796324325444,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,12,0,3
+1796324325848,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,12,0,2
+1796324326249,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,12,0,3
+1796324326646,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,9751,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,12,0,2
+1796324327048,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-13,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324327451,364,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,364,0,2
+1796324327844,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,13,0,3
+1796324328246,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,4382,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,12,0,3
+1796324328656,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,4516,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,13,0,3
+1796324329043,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,9897,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,12,0,2
+1796324329445,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,764,0,4
+1796324329849,1116,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1116,0,3
+1796324330239,733,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,732,0,3
+1796324330647,1080,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1080,0,2
+1796324331049,1435,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1434,0,2
+1796324331443,1046,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,1046,0,2
+1796324331844,651,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,651,0,3
+1796324332253,249,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,248,0,3
+1796324332733,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,11,0,2
+1796324333048,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,6495,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,13,0,3
+1796324333450,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,14,0,3
+1796324333856,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,4596,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,12,0,3
+1796324334246,760,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-19,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324334652,361,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,361,0,4
+1796324335052,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,11,0,3
+1796324335445,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,13,0,3
+1796324335848,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,11,0,2
+1796324336251,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,11,0,3
+1796324336645,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,12,0,3
+1796324337048,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,12,0,3
+1796324337450,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,12,0,3
+1796324337844,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-22,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,4
+1796324338247,365,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,365,0,2
+1796324338654,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,12,0,2
+1796324339043,765,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-23,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,764,0,4
+1796324339448,367,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,366,0,3
+1796324339848,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324340238,378,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,377,0,3
+1796324340647,760,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324341050,364,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,364,0,3
+1796324341441,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324341843,365,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,10746,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,365,0,5
+1796324342255,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,12,0,3
+1796324342731,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-1,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324343050,448,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,448,0,3
+1796324343449,805,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,805,0,2
+1796324343858,403,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,402,0,2
+1796324344245,23,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,22,0,3
+1796324344652,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,14,0,3
+1796324345051,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,2
+1796324345445,1123,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-20,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1123,0,3
+1796324345847,1478,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1478,0,3
+1796324346251,1081,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,1080,0,4
+1796324346643,695,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,6311,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB577&pagina=1&tamano=20,695,0,2
+1796324347047,298,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,298,0,3
+1796324347449,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-5,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324347843,375,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,374,0,2
+1796324348246,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,15,0,5
+1796324348655,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,12,0,3
+1796324349040,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-23,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324349445,1113,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1113,0,2
+1796324349845,1469,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1468,0,2
+1796324350238,1082,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,1082,0,3
+1796324350645,681,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,4596,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,681,0,3
+1796324351051,1031,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1030,0,2
+1796324351440,648,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,648,0,4
+1796324351843,252,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,251,0,2
+1796324352256,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,11,0,2
+1796324352732,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,12,0,2
+1796324353049,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-18,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324353452,1116,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1115,0,3
+1796324353859,716,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,715,0,2
+1796324354245,335,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,335,0,2
+1796324354653,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-11,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324355053,1117,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1117,0,2
+1796324355444,1482,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-20,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1482,0,3
+1796324355849,1833,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1833,0,3
+1796324356250,1439,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,1438,0,3
+1796324356645,1800,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1800,0,2
+1796324357050,1402,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,1401,0,3
+1796324357451,1007,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,1007,0,2
+1796324357844,621,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,621,0,3
+1796324358247,225,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,225,0,3
+1796324358655,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,10746,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,11,0,3
+1796324359042,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,12,0,3
+1796324359445,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,12,0,3
+1796324359849,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324360243,374,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,9751,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,373,0,2
+1796324360647,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,11,0,2
+1796324361052,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,12,0,2
+1796324361441,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,15,0,5
+1796324361844,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,4382,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,10,0,2
+1796324362254,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,4516,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,11,0,3
+1796324362733,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-1,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324363050,451,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,451,0,2
+1796324363450,807,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,807,0,3
+1796324363857,1156,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1156,0,3
+1796324364246,774,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,7403,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,774,0,3
+1796324364654,373,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,373,0,2
+1796324365052,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,11,0,2
+1796324365445,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,12,0,2
+1796324365848,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324366250,366,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,366,0,1
+1796324366645,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324367049,365,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,364,0,2
+1796324367452,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,4596,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,11,0,3
+1796324367843,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-22,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324368247,1114,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-14,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1113,0,2
+1796324368654,712,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,712,0,2
+1796324369042,331,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,331,0,4
+1796324369447,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,11,0,2
+1796324369846,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,12,0,4
+1796324370240,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,11,0,2
+1796324370646,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,12,0,2
+1796324371051,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324371444,1126,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1125,0,3
+1796324371845,1481,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-17,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1481,0,2
+1796324372255,1078,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,1078,0,3
+1796324372731,608,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,10408,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC111&pagina=1&tamano=20,608,0,2
+1796324373050,297,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,297,0,2
+1796324373452,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,9061,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB430&pagina=1&tamano=20,12,0,2
+1796324373858,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324374246,380,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,380,0,2
+1796324374653,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,11,0,2
+1796324375052,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,13,0,3
+1796324375446,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,10746,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,11,0,2
+1796324375848,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,11,0,2
+1796324376251,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,10,0,1
+1796324376644,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,11,0,3
+1796324377048,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,9751,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,11,0,3
+1796324377450,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,12,0,2
+1796324377844,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-22,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324378246,366,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,365,0,3
+1796324378654,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,4382,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,11,0,2
+1796324379044,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,4516,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,12,0,3
+1796324379446,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324379846,369,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,369,0,3
+1796324380241,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,6311,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB577&pagina=1&tamano=20,12,0,3
+1796324380647,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,11,0,2
+1796324381050,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324381441,377,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,376,0,3
+1796324381842,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-17,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324382253,358,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,358,0,2
+1796324382730,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,12,0,3
+1796324383050,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-18,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324383452,367,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,6495,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,366,0,2
+1796324383856,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324384245,1129,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-19,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1128,0,4
+1796324384652,728,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,6938,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,728,0,2
+1796324385052,1085,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1085,0,3
+1796324385445,698,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,698,0,3
+1796324385847,1051,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1051,0,5
+1796324386252,653,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,653,0,2
+1796324386645,1017,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1017,0,4
+1796324387048,621,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,621,0,6
+1796324387452,224,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,224,0,3
+1796324387845,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,12,0,4
+1796324388247,18,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,10575,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,18,0,6
+1796324388656,16,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,16,0,5
+1796324389042,17,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,17,0,5
+1796324389446,760,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,2
+1796324389847,1116,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1115,0,2
+1796324390239,730,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,9061,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB430&pagina=1&tamano=20,730,0,2
+1796324390646,330,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,329,0,2
+1796324391050,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,11,0,2
+1796324391442,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,12,0,3
+1796324391843,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,11,0,2
+1796324392253,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-9,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,764,0,4
+1796324392730,293,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,292,0,5
+1796324393049,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,13,0,4
+1796324393450,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,3
+1796324393857,1113,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1113,0,2
+1796324394247,729,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,729,0,4
+1796324394653,330,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,330,0,2
+1796324395053,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,14,0,5
+1796324395447,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,4382,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,14,0,5
+1796324395847,766,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,766,0,5
+1796324396249,371,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,9897,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,371,0,3
+1796324396644,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324397048,363,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,6311,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB577&pagina=1&tamano=20,362,0,4
+1796324397449,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,13,0,4
+1796324397844,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-22,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324398246,366,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,366,0,3
+1796324398654,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-6,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324399041,381,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,381,0,3
+1796324399444,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,11,0,3
+1796324399847,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,11,0,2
+1796324400238,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,6495,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,12,0,2
+1796324400645,768,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,767,0,4
+1796324401049,1118,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1117,0,5
+1796324401445,1477,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1477,0,4
+1796324401843,1087,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,1087,0,3
+1796324402255,1431,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-9,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1431,0,2
+1796324402731,962,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,962,0,5
+1796324403052,648,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,647,0,2
+1796324403451,254,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,254,0,2
+1796324403858,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324404247,379,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,379,0,2
+1796324404654,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,12,0,3
+1796324405052,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,10575,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,13,0,3
+1796324405448,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,11,0,3
+1796324405849,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,11,0,2
+1796324406250,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,10408,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC111&pagina=1&tamano=20,11,0,3
+1796324406644,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324407048,1113,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-13,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1113,0,4
+1796324407449,719,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,718,0,4
+1796324407842,332,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,332,0,4
+1796324408246,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,8411,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP142&pagina=1&tamano=20,12,0,3
+1796324408654,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-6,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,4
+1796324409042,382,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,10746,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ418&pagina=1&tamano=20,381,0,3
+1796324409446,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324409845,369,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,6436,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH753&pagina=1&tamano=20,368,0,3
+1796324410241,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-24,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324410645,1113,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1113,0,2
+1796324411049,716,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,7873,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,716,0,2
+1796324411441,1080,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-25,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1080,0,2
+1796324411845,683,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,682,0,2
+1796324412254,1030,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-9,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1029,0,3
+1796324412732,557,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,4516,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,557,0,2
+1796324413050,246,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,9897,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,246,0,2
+1796324413451,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,13,0,3
+1796324413857,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324414245,380,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,380,0,5
+1796324414654,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,7403,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,12,0,3
+1796324415053,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,12,0,2
+1796324415447,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,14,0,4
+1796324415850,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324416252,366,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,366,0,2
+1796324416645,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,12,0,3
+1796324417048,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-13,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,3
+1796324417450,366,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,366,0,3
+1796324417843,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,4596,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,14,0,4
+1796324418248,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,6938,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,13,0,3
+1796324418656,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,12,0,3
+1796324419042,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,11,0,3
+1796324419448,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,12,0,2
+1796324419846,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,11,0,2
+1796324420240,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-24,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,764,0,4
+1796324420647,364,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,364,0,4
+1796324421050,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,12,0,2
+1796324421441,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,4474,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD559&pagina=1&tamano=20,11,0,3
+1796324421843,18,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,10575,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,18,0,6
+1796324422253,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,12,0,3
+1796324422731,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,13,0,4
+1796324423048,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-18,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324423449,368,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,367,0,4
+1796324423857,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-2,text,true,,9061,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB430&pagina=1&tamano=20,12,0,2
+1796324424245,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,14,0,3
+1796324424653,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,12,0,3
+1796324425052,760,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-3,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,760,0,1
+1796324425445,373,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,373,0,3
+1796324425847,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-12,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324426249,365,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,4452,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC119&pagina=1&tamano=20,364,0,3
+1796324426644,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-21,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324427049,363,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,5011,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL666&pagina=1&tamano=20,363,0,2
+1796324427450,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,9751,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL453&pagina=1&tamano=20,11,0,2
+1796324427843,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-22,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324428247,365,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,7029,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,364,0,5
+1796324428654,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,6002,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,12,0,2
+1796324429042,761,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-23,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324429444,1116,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-15,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1116,0,4
+1796324429847,719,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,9897,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,719,0,3
+1796324430239,334,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,7857,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,334,0,2
+1796324430646,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,6311,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB577&pagina=1&tamano=20,13,0,3
+1796324431051,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,6318,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,12,0,2
+1796324431441,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,7403,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,13,0,2
+1796324431844,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,7197,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP232&pagina=1&tamano=20,11,0,2
+1796324432253,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,6408,219,25,25,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,12,0,3
+1796324432732,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-1,text,true,,9144,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,13,0,3
+1796324433049,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-18,text,true,,5765,219,25,25,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,11,0,2
+1796324433450,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-10,text,true,,9147,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,13,0,3
+1796324433857,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,761,0,2
+1796324434246,379,Bandeja por placa,200,OK,Usuarios de la bandeja 1-19,text,true,,7271,219,25,25,http://localhost:8080/api/reclamaciones?placa=HYC412&pagina=1&tamano=20,379,0,3
+1796324434653,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-11,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324435052,370,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,6938,219,25,25,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,370,0,2
+1796324435445,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,7972,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX442&pagina=1&tamano=20,12,0,3
+1796324435849,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,2127,219,25,25,http://localhost:8080/api/reclamaciones?placa=ABC123&pagina=1&tamano=20,14,0,4
+1796324436251,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,7836,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST840&pagina=1&tamano=20,13,0,3
+1796324436647,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,8017,219,25,25,http://localhost:8080/api/reclamaciones?placa=PLQ168&pagina=1&tamano=20,14,0,4
+1796324437048,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,767,219,25,25,http://localhost:8080/api/reclamaciones?placa=QRS567&pagina=1&tamano=20,11,0,3
+1796324437451,16,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,6951,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL235&pagina=1&tamano=20,13,0,3
+1796324437844,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,9423,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH517&pagina=1&tamano=20,15,0,3
+1796324438247,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-14,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,2
+1796324438655,361,Bandeja por placa,200,OK,Usuarios de la bandeja 1-6,text,true,,10575,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH417&pagina=1&tamano=20,361,0,3
+1796324439042,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,3896,219,25,25,http://localhost:8080/api/reclamaciones?placa=TUV890&pagina=1&tamano=20,13,0,4
+1796324439446,13,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,13135,219,25,25,http://localhost:8080/api/reclamaciones?placa=JKL602&pagina=1&tamano=20,13,0,3
+1796324439847,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-7,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,764,0,4
+1796324440239,379,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,9369,219,25,25,http://localhost:8080/api/reclamaciones?placa=FGH403&pagina=1&tamano=20,378,0,5
+1796324440650,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-16,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324441050,369,Bandeja por placa,200,OK,Usuarios de la bandeja 1-8,text,true,,8814,219,25,25,http://localhost:8080/api/reclamaciones?placa=VWX845&pagina=1&tamano=20,369,0,4
+1796324441444,14,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,11500,219,25,25,http://localhost:8080/api/reclamaciones?placa=MNP145&pagina=1&tamano=20,14,0,4
+1796324441844,763,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-17,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324442254,359,Bandeja por placa,200,OK,Usuarios de la bandeja 1-9,text,true,,5932,219,25,25,http://localhost:8080/api/reclamaciones?placa=RST195&pagina=1&tamano=20,358,0,4
+1796324442730,765,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-1,text,true,,13932,225,25,25,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,764,0,5
+1796324443049,1203,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-18,text,true,,13932,225,24,24,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1203,0,5
+1796324443450,1557,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-10,text,true,,13932,225,23,23,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1557,0,2
+1796324443858,1906,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-2,text,true,,13932,225,22,22,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,1905,0,4
+1796324444244,2276,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-19,text,true,,13932,225,21,21,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,2275,0,3
+1796324444653,1874,Bandeja por placa,200,OK,Usuarios de la bandeja 1-11,text,true,,7873,219,20,20,http://localhost:8080/api/reclamaciones?placa=RST150&pagina=1&tamano=20,1874,0,2
+1796324445053,1481,Bandeja por placa,200,OK,Usuarios de la bandeja 1-3,text,true,,7029,219,19,19,http://localhost:8080/api/reclamaciones?placa=WRT232&pagina=1&tamano=20,1480,0,2
+1796324445445,1094,Bandeja por placa,200,OK,Usuarios de la bandeja 1-20,text,true,,6002,219,18,18,http://localhost:8080/api/reclamaciones?placa=MNP654&pagina=1&tamano=20,1094,0,3
+1796324445847,698,Bandeja por placa,200,OK,Usuarios de la bandeja 1-12,text,true,,4382,219,17,17,http://localhost:8080/api/reclamaciones?placa=PLQ360&pagina=1&tamano=20,697,0,4
+1796324446250,300,Bandeja por placa,200,OK,Usuarios de la bandeja 1-4,text,true,,4516,219,16,16,http://localhost:8080/api/reclamaciones?placa=WRT652&pagina=1&tamano=20,300,0,3
+1796324446645,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-21,text,true,,9897,219,15,15,http://localhost:8080/api/reclamaciones?placa=RST986&pagina=1&tamano=20,12,0,3
+1796324447048,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-13,text,true,,7857,219,14,14,http://localhost:8080/api/reclamaciones?placa=VWX420&pagina=1&tamano=20,14,0,3
+1796324447451,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-5,text,true,,6311,219,13,13,http://localhost:8080/api/reclamaciones?placa=GZB577&pagina=1&tamano=20,15,0,4
+1796324447845,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-22,text,true,,6318,219,12,12,http://localhost:8080/api/reclamaciones?placa=WRT798&pagina=1&tamano=20,14,0,4
+1796324448246,16,Bandeja por placa,200,OK,Usuarios de la bandeja 1-14,text,true,,7403,219,11,11,http://localhost:8080/api/reclamaciones?placa=BCD275&pagina=1&tamano=20,15,0,4
+1796324448654,766,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-6,text,true,,13932,225,10,10,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,765,0,5
+1796324449043,382,Bandeja por placa,200,OK,Usuarios de la bandeja 1-23,text,true,,6408,219,9,9,http://localhost:8080/api/reclamaciones?placa=BCD863&pagina=1&tamano=20,382,0,2
+1796324449446,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-15,text,true,,9144,219,8,8,http://localhost:8080/api/reclamaciones?placa=VWX669&pagina=1&tamano=20,11,0,2
+1796324449846,11,Bandeja por placa,200,OK,Usuarios de la bandeja 1-7,text,true,,5765,219,7,7,http://localhost:8080/api/reclamaciones?placa=WRT398&pagina=1&tamano=20,11,0,3
+1796324450241,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-24,text,true,,9147,219,6,6,http://localhost:8080/api/reclamaciones?placa=PLQ197&pagina=1&tamano=20,12,0,2
+1796324450647,12,Bandeja por placa,200,OK,Usuarios de la bandeja 1-16,text,true,,6495,219,5,5,http://localhost:8080/api/reclamaciones?placa=GZB401&pagina=1&tamano=20,11,0,3
+1796324451051,762,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-8,text,true,,13932,225,4,4,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,762,0,3
+1796324451442,378,Bandeja por placa,200,OK,Usuarios de la bandeja 1-25,text,true,,4596,219,3,3,http://localhost:8080/api/reclamaciones?placa=BCD328&pagina=1&tamano=20,378,0,2
+1796324451843,15,Bandeja por placa,200,OK,Usuarios de la bandeja 1-17,text,true,,6938,219,2,2,http://localhost:8080/api/reclamaciones?placa=GZB676&pagina=1&tamano=20,15,0,4
+1796324452254,764,Bandeja por poliza colectiva,200,OK,Usuarios de la bandeja 1-9,text,true,,13932,225,1,1,http://localhost:8080/api/reclamaciones?poliza=POL-FL-2290&pagina=1&tamano=20,763,0,4

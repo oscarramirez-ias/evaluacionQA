@@ -1,27 +1,82 @@
-name: Playwright Tests
+# Suite automatizada de SIRA (Parte 2).
+# Ejecución manual (workflow_dispatch) porque la imagen del sistema bajo prueba todavía no está
+# publicada en un registro (decisión D-31). Cuando lo esté, se puede agregar `pull_request`.
+#
+# Configuración necesaria en el repositorio (Settings → Secrets and variables → Actions):
+#   Variable  SIRA_IMAGEN              imagen del sistema, por ejemplo ghcr.io/<org>/sbp-qa-20261120-8j5w:1.0
+#   Secretos  SIRA_ASESOR1_USUARIO, SIRA_ASESOR1_CLAVE, SIRA_ASESOR2_USUARIO, SIRA_ASESOR2_CLAVE,
+#             SIRA_ANALISTA1_USUARIO, SIRA_ANALISTA1_CLAVE, SIRA_AUDITOR1_USUARIO, SIRA_AUDITOR1_CLAVE
+name: Suite SIRA
+
 on:
-  push:
-    branches: [ main, master ]
-  pull_request:
-    branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      imagen:
+        description: Imagen del sistema bajo prueba (vacío = variable SIRA_IMAGEN)
+        required: false
+
 jobs:
-  test:
-    timeout-minutes: 60
+  suite:
+    timeout-minutes: 20
     runs-on: ubuntu-latest
+    env:
+      CI: 'true'
+      SIRA_BASE_URL: http://localhost:8080
+      SIRA_ASESOR1_USUARIO: ${{ secrets.SIRA_ASESOR1_USUARIO }}
+      SIRA_ASESOR1_CLAVE: ${{ secrets.SIRA_ASESOR1_CLAVE }}
+      SIRA_ASESOR2_USUARIO: ${{ secrets.SIRA_ASESOR2_USUARIO }}
+      SIRA_ASESOR2_CLAVE: ${{ secrets.SIRA_ASESOR2_CLAVE }}
+      SIRA_ANALISTA1_USUARIO: ${{ secrets.SIRA_ANALISTA1_USUARIO }}
+      SIRA_ANALISTA1_CLAVE: ${{ secrets.SIRA_ANALISTA1_CLAVE }}
+      SIRA_AUDITOR1_USUARIO: ${{ secrets.SIRA_AUDITOR1_USUARIO }}
+      SIRA_AUDITOR1_CLAVE: ${{ secrets.SIRA_AUDITOR1_CLAVE }}
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
-      with:
-        node-version: lts/*
-    - name: Install dependencies
-      run: npm install -g pnpm && pnpm install
-    - name: Install Playwright Browsers
-      run: pnpm exec playwright install --with-deps
-    - name: Run Playwright tests
-      run: pnpm exec playwright test
-    - uses: actions/upload-artifact@v4
-      if: ${{ !cancelled() }}
-      with:
-        name: playwright-report
-        path: playwright-report/
-        retention-days: 30
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: pnpm
+      - name: Instalar dependencias
+        run: pnpm install --frozen-lockfile
+      - name: Instalar Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Levantar el sistema bajo prueba (contenedor recién creado)
+        env:
+          IMAGEN: ${{ inputs.imagen || vars.SIRA_IMAGEN }}
+        run: |
+          docker run --name sbp -d -p 8080:8080 "$IMAGEN"
+          for i in $(seq 1 30); do
+            curl -fsS http://localhost:8080/api/health && exit 0
+            sleep 2
+          done
+          docker logs sbp
+          exit 1
+
+      # Dos corridas seguidas contra el mismo contenedor: la segunda prueba que la suite
+      # funciona contra un contenedor ya usado (sección 6 del enunciado).
+      - name: Corrida 1 (contenedor recién creado)
+        id: corrida1
+        continue-on-error: true
+        run: pnpm test --reporter=list,html
+        env:
+          PLAYWRIGHT_HTML_OUTPUT_DIR: playwright-report/corrida1
+      - name: Corrida 2 (mismo contenedor, ya usado)
+        id: corrida2
+        continue-on-error: true
+        run: pnpm test --reporter=list,html
+        env:
+          PLAYWRIGHT_HTML_OUTPUT_DIR: playwright-report/corrida2
+
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: reporte-playwright
+          path: playwright-report/
+          retention-days: 30
+      - name: Resultado
+        if: ${{ steps.corrida1.outcome == 'failure' || steps.corrida2.outcome == 'failure' }}
+        run: |
+          echo "La suite tiene fallos. Revisa el reporte; los defectos conocidos aparecen como anotación 'defecto'."
+          exit 1

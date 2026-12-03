@@ -254,7 +254,8 @@ Convenciones: "POST" = `POST /api/reclamaciones` con token de **asesor1** y cuer
 - **Herramienta:** JMeter 5.6.3
 - **Modelo:** 25 usuarios concurrentes. Cada uno hace una búsqueda cada 10 s (2,5 búsquedas/s en total). El 70 % busca por placa individual (CSV de placas) y el 30 % por `poliza=POL-FL-2290`. Rampa de 30 s y 3 minutos sostenidos (el mínimo es 2).
 - **Esperado:** p95 de `GET /api/reclamaciones` ≤ 800 ms y 0 % de errores. Además se mide el p95 de cada tipo de búsqueda por separado.
-- **Resultado:** Pendiente (Parte 3). Riesgo alto de incumplir por la observación de CP-11.
+- **Implementación:** `rendimiento/hora-pico-bandeja.jmx`, datos `rendimiento/datos/placas.csv` (42 placas individuales), ejecución `.\rendimiento\ejecutar.ps1`.
+- **Resultado (2026-12-03): FALLA (NO CUMPLE).** Tramo sostenido de 180 s con 25 usuarios, 450 búsquedas, 0 % errores. **p95 = 1.129 ms** (JMeter: 1.125,6 ms). Por placa p95 = 730 ms; por póliza colectiva p95 = 1.478 ms. Defecto **DEF-08**. Resumen en `rendimiento/resultados/resumen.md`.
 
 ### CP-15 — Accesibilidad y navegadores (no funcional)
 - **Regla:** WCAG 2.2 AA; Chrome, Edge y Firefox (sección 2) · **Riesgo:** F5 · **Técnica:** particiones de equivalencia (una partición por navegador)
@@ -305,7 +306,7 @@ Convenciones: "POST" = `POST /api/reclamaciones` con token de **asesor1** y cuer
 | CP-11 Bandeja | F3 | ✔ Pasa | — |
 | CP-12 R1/R13 | F4 | ✔ Pasa | — |
 | CP-13 Sesión e interfaz | F6/F5 | ✔ Pasa (3 navegadores) | — |
-| CP-14 Rendimiento | F3 | Pendiente (Parte 3, JMeter) | — |
+| CP-14 Rendimiento | F3 | ✘ Falla (p95 1.129 ms) | DEF-08 |
 | CP-15 Accesibilidad | F5 | ✘ Falla (3 navegadores) | DEF-06, DEF-07 |
 
 ### Casos automatizados en la suite (Parte 2, `pnpm test`)
@@ -332,3 +333,4 @@ Convenciones: "POST" = `POST /api/reclamaciones` con token de **asesor1** y cuer
 | DEF-05 | R12 / sección 5 | Un estimado igual al 75 % del valor asegurado se liquida como pérdida parcial; debía ser total. | Alta: paga de menos en el límite (48.600.000 en lugar de 64.800.000). |
 | DEF-06 | WCAG 1.3.1, 3.3.2, 4.1.2 | Los campos del aviso de siniestro no tienen etiqueta asociada. | Media. |
 | DEF-07 | WCAG 3.3.1, 4.1.3 | Los errores del aviso solo se muestran con color y el resultado no se anuncia. | Media. |
+| DEF-08 | RNF rendimiento | p95 de la bandeja en hora pico = 1.129 ms (límite 800 ms). | Alta. |

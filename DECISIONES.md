@@ -364,6 +364,101 @@ Inicio: 12:30 · Fin de la Parte 1: 13:19 · Fin: <pendiente>
 - **Consecuencias y trade-offs:** ninguno relevante.
 - **Dónde se ve:** `playwright.config.ts`.
 
+---
+## Parte 3: Defectos, rendimiento y trazabilidad
+
+### D-34 Duración del escenario: 30 s de rampa y 180 s sostenidos
+- **Tema:** rendimiento
+- **Contexto:** el requisito exige la hora pico "sostenida durante al menos 2 minutos".
+- **Alternativas consideradas:** exactamente 2 minutos (más rápido, pero sin margen: si la rampa se cuenta dentro, no se cumple el mínimo) o 3 minutos sostenidos después de la rampa.
+- **Decisión:** 30 s de rampa y 180 s sostenidos (210 s en total). El p95 del requisito se calcula solo sobre el tramo sostenido.
+- **Por qué:** supera el mínimo con margen y la rampa no distorsiona el p95.
+- **Consecuencias y trade-offs:** cada corrida tarda unos 4 minutos. Los valores se pueden cambiar con `-Jduracion` y `-Jrampa`.
+- **Dónde se ve:** `rendimiento/hora-pico-bandeja.jmx`, `rendimiento/resumen.mjs`.
+
+### D-35 Ritmo con Constant Throughput Timer
+- **Tema:** rendimiento
+- **Contexto:** "cada uno hace en promedio una búsqueda cada 10 segundos".
+- **Alternativas consideradas:**
+  - Pausa fija de 10 s después de cada respuesta: si el sistema se pone lento, la carga baja y el resultado se ve mejor de lo que es.
+  - *Constant Throughput Timer* de 6 búsquedas por minuto por usuario: mantiene la carga en 2,5/s aunque las respuestas se demoren.
+- **Decisión:** *Constant Throughput Timer*, 6/min, "solo este hilo".
+- **Por qué:** reproduce la carga real de la hora pico (2,5 búsquedas/s).
+- **Consecuencias y trade-offs:** con la rampa la tasa medida es de 2,39/s; en el tramo sostenido, de 2,5/s.
+- **Dónde se ve:** `rendimiento/hora-pico-bandeja.jmx`.
+
+### D-36 Mezcla 70/30 con Switch Controller aleatorio
+- **Tema:** rendimiento
+- **Contexto:** el 70 % de las búsquedas son por placa y el 30 % por póliza colectiva.
+- **Alternativas consideradas:**
+  - Dos *Throughput Controller* (70 % y 30 %): son independientes, así que una iteración puede ejecutar dos búsquedas o ninguna, y eso altera el ritmo.
+  - Un *Switch Controller* con un número aleatorio: exactamente una búsqueda por iteración.
+- **Decisión:** *Switch Controller* con `__groovy(new Random().nextInt(100) < 70 ? 0 : 1)`.
+- **Por qué:** mantiene la mezcla y el ritmo a la vez.
+- **Consecuencias y trade-offs:** la mezcla es aleatoria (71 % en la corrida final, 75 % en la anterior); el resumen la informa.
+- **Dónde se ve:** `rendimiento/hora-pico-bandeja.jmx`.
+
+### D-37 Datos del escenario: placas individuales y póliza colectiva con tamano=20
+- **Tema:** datos
+- **Contexto:** las búsquedas por placa necesitan placas reales y no deben interferir con la suite.
+- **Alternativas consideradas:** una sola placa (sin variedad), las placas KLP (se mezclan con la suite) o las 42 placas individuales semilla.
+- **Decisión:** CSV con las 42 placas individuales. Las búsquedas usan `tamano=20`, igual que la pantalla de la bandeja.
+- **Por qué:** la prueba solo lee, y usa los mismos parámetros que la interfaz en producción.
+- **Consecuencias y trade-offs:** no incluye búsquedas combinadas por estado. No se probó la flota por placa (TDV001…), que responde igual de rápido que las placas individuales (CP-11, ~9 ms).
+- **Dónde se ve:** `rendimiento/datos/placas.csv`.
+
+### D-38 Un solo inicio de sesión compartido y credenciales por variables de entorno
+- **Tema:** seguridad
+- **Contexto:** todas las búsquedas exigen un token.
+- **Alternativas consideradas:**
+  - Que cada usuario inicie sesión: más realista, pero el login no es parte del requisito y suma carga ajena a la bandeja.
+  - Un `setUp Thread Group` que inicia sesión una vez y comparte el token.
+  - Para las credenciales: `-Jusuario`/`-Jclave` (simple) o variables de entorno leídas con `__groovy(System.getenv(...))`.
+- **Decisión:** un login en el setUp; credenciales por variables de entorno que `ejecutar.ps1` toma del `.env` y borra al terminar.
+- **Por qué:** en la primera corrida comprobé que `-J` escribe la clave en `jmeter.log` ("Setting JMeter property: clave=…"). Con variables de entorno no queda registrada. Repetí la corrida para que la evidencia del repositorio no tenga la clave.
+- **Consecuencias y trade-offs:** las 25 sesiones comparten el token de asesor1. Si el sistema limitara peticiones por token, el escenario no lo mostraría.
+- **Dónde se ve:** `rendimiento/hora-pico-bandeja.jmx`, `rendimiento/ejecutar.ps1`.
+
+### D-39 Resumen propio además del reporte HTML de JMeter
+- **Tema:** rendimiento
+- **Contexto:** el requisito se mide sobre la bandeja en el tramo sostenido; el reporte de JMeter mezcla el login y la rampa.
+- **Alternativas consideradas:** solo el reporte HTML de JMeter o un script que calcule el p95 sin la rampa y sin el login.
+- **Decisión:** los dos. `resumen.mjs` escribe `resumen.md` con el p95 por tipo de búsqueda, el total y el tramo sostenido.
+- **Por qué:** la conclusión queda trazable a un número que se puede explicar. Los dos dan casi lo mismo (1.129 ms y 1.125,6 ms).
+- **Consecuencias y trade-offs:** un script más para mantener.
+- **Dónde se ve:** `rendimiento/resumen.mjs`, `rendimiento/resultados/resumen.md`.
+
+### D-40 Evidencia de defectos con un script reproducible
+- **Tema:** pruebas
+- **Contexto:** cada defecto necesita la petición y la respuesta como evidencia.
+- **Alternativas consideradas:** copiar a mano trozos del reporte de Playwright (rápido, pero difícil de repetir) o un script que reproduce cada defecto y guarda JSON.
+- **Decisión:** `evidencias/defectos/reproducir.mjs`. Usa KLP308-KLP309 (libres) y DFG456, y libera las placas al terminar.
+- **Por qué:** el equipo de desarrollo puede reproducir cada defecto con un solo comando y verificar la corrección.
+- **Consecuencias y trade-offs:** el script usa `fetch` directo y no la librería TypeScript de `lib/`, para correr con `node` sin compilar.
+- **Dónde se ve:** `evidencias/defectos/`.
+
+### D-41 Severidad y prioridad por separado
+- **Tema:** pruebas
+- **Contexto:** el enunciado pide severidad y prioridad.
+- **Alternativas consideradas:** un solo valor (más simple, pero mezcla impacto y urgencia) o dos escalas.
+- **Decisión:** severidad = impacto en el negocio; prioridad = urgencia antes de liberar (P1 bloquea). Por ejemplo, DEF-02 y DEF-05 son de severidad alta pero P2, porque afectan un solo valor límite. DEF-08 es de severidad alta (no hay errores) pero P1, porque incumple un requisito explícito de la versión.
+- **Por qué:** el dictamen debe decir qué bloquea la liberación.
+- **Consecuencias y trade-offs:** las dos escalas deben explicarse en la sustentación.
+- **Dónde se ve:** DEFECTOS.md.
+
+### D-42 Inferir la causa con pruebas de control
+- **Tema:** pruebas
+- **Contexto:** el enunciado pide la causa probable cuando el comportamiento permita inferirla.
+- **Alternativas consideradas:** suponer la causa solo con el resultado o agregar pruebas de control.
+- **Decisión:** pruebas de control para cada defecto de límite: 45.000.001 ya da pérdida total (DEF-05: `>` en lugar de `>=`), fin + 1 se rechaza y el inicio se acepta (DEF-02: fin exclusivo), 30 frente a 31 días (DEF-01: plazo de 30 días), y búsqueda por póliza lenta con un solo usuario (DEF-08: costo propio de la consulta, no solo de la carga).
+- **Por qué:** una causa respaldada por un control es defendible y ahorra tiempo de diagnóstico al equipo.
+- **Consecuencias y trade-offs:** son inferencias desde fuera (caja negra); sin el código no son certezas.
+- **Dónde se ve:** DEFECTOS.md (secciones "Causa probable").
+
+## Qué probé y qué no (sección 7 del enunciado)
+- **Probé:** las 13 reglas de negocio y la liquidación (las 13 reglas tienen al menos un caso), inicio de sesión, pantallas por rol, filtros y paginación de la bandeja, rendimiento de la hora pico con JMeter, accesibilidad básica y los 3 navegadores. Resultado: 8 defectos y 1 observación (DEFECTOS.md).
+- **No probé:** la concurrencia de R7, una placa inválida al radicar, el cuerpo mal formado en POST y PATCH, el 404 en PATCH, todas las combinaciones de R9 y R10, el análisis completo de WCAG (Lighthouse pendiente) y la seguridad avanzada. El motivo y cómo lo probaría están en TRAZABILIDAD.md, sección 4.
+
 ## Lo que dejé fuera y por qué
 - Concurrencia en R7 (dos avisos simultáneos de la misma placa): requiere una prueba de carrera que no cabe en el tiempo.
 - Festivos en R6: la especificación dice que el sistema no los considera.
@@ -372,7 +467,12 @@ Inicio: 12:30 · Fin de la Parte 1: 13:19 · Fin: <pendiente>
 
 - En la suite (Parte 2): R4 fin de vigencia y R5 límite exacto de 2 años, porque las placas reservadas no lo permiten (D-25); Edge y Firefox (D-30).
 
+- En rendimiento: pruebas de estrés por encima de la hora pico y una prueba de duración larga. El requisito solo define la hora pico.
+- Lighthouse quedó pendiente de ejecución manual (D-16).
+
 ## Si tuviera más tiempo
+- Repetir el escenario de rendimiento con el volumen de producción (180.000 reclamaciones). Si una búsqueda por póliza tarda 760 ms con 1.890, es probable que con 100 veces más datos empeore mucho. No se puede hacer porque la API no permite cargar datos masivos.
+- Medir la búsqueda por póliza con distintos `tamano` y con filtro de estado, para separar el costo de filtrar del costo de paginar.
 - Pedir al equipo de desarrollo placas reservadas con vigencias antiguas y próximas a vencer para automatizar R4 fin y R5 2 años.
 - Publicar la imagen en un registro y activar el workflow en `pull_request`.
 - Probar la concurrencia de R7 con varias peticiones simultáneas sobre la misma placa.

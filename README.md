@@ -8,7 +8,7 @@ Pruebas de la versión 4.2 de SIRA (Sistema de Reclamaciones de Autos de Ruta Se
 | Suite automatizada (`tests/`, `datos/`) | 4 casos de API y 4 de interfaz con Playwright (Parte 2) |
 | [DEFECTOS.md](DEFECTOS.md) | Defectos reproducibles (Parte 3) |
 | [TRAZABILIDAD.md](TRAZABILIDAD.md) | Regla → caso → resultado → defecto (Parte 3) |
-| `rendimiento/` | Escenario de hora pico con JMeter (Parte 3) |
+| `rendimiento/` | Escenario de hora pico con JMeter y resultados (Parte 3) |
 | [DECISIONES.md](DECISIONES.md) | Supuestos y decisiones |
 
 ## Requisitos
@@ -67,14 +67,35 @@ Cuando se corrija un defecto, su prueba pasa a verde sin cambiar nada.
 - **Sin credenciales en el código:** se leen de variables de entorno (`lib/config.ts`). La evidencia adjunta al reporte oculta claves y tokens.
 - **Datos separados del código:** `datos/suite.json` (suite) y `exploracion/datos/parte1.json` (Parte 1).
 
-## 4. Integración continua
+## 4. Escenario de rendimiento (JMeter)
+
+```powershell
+$env:JMETER_HOME = "$env:USERPROFILE\tools\apache-jmeter-5.6.3"   # si JMeter está en otra ruta
+.\rendimiento\ejecutar.ps1
+```
+
+- **Plan:** `rendimiento/hora-pico-bandeja.jmx`. Simula 25 usuarios, cada uno con una búsqueda cada 10 s (*Constant Throughput Timer*), 70 % por placa y 30 % por `POL-FL-2290`. Tiene 30 s de rampa y 180 s sostenidos, unos 4 minutos en total.
+- **Datos:** `rendimiento/datos/placas.csv`, con 42 placas individuales.
+- **Credenciales:** se toman de `.env` y llegan a JMeter como variables de entorno, así no quedan en el `.jmx` ni en `jmeter.log`.
+- **Resultados:** `rendimiento/resultados/` contiene `resumen.md` (p95 por tipo y total), `reporte-html/index.html` (reporte de JMeter), `resultados.jtl` y `jmeter.log`. Para regenerar solo el resumen: `node rendimiento/resumen.mjs`.
+- **Conclusión del 2026-12-03:** **no cumple**. El p95 sostenido fue de 1.129 ms contra un límite de 800 ms, sin errores (ver DEF-08).
+
+## 5. Reproducir los defectos
+
+```powershell
+node evidencias/defectos/reproducir.mjs
+```
+
+Reproduce DEF-01 a DEF-05 y guarda la petición y la respuesta de cada uno en `evidencias/defectos/DEF-xx.json`. Usa las placas KLP308 y KLP309 y DFG456, y las deja libres.
+
+## 6. Integración continua
 
 `.github/workflows/playwright.yml` se ejecuta a mano (Actions → *Suite SIRA* → *Run workflow*). Levanta un contenedor recién creado, corre la suite dos veces seguidas contra él y publica los dos reportes. Necesita:
 
 - La variable `SIRA_IMAGEN`, con la imagen publicada en un registro (pendiente; ver DECISIONES.md).
 - Los 8 secretos `SIRA_*_USUARIO` y `SIRA_*_CLAVE`.
 
-## 5. Estructura
+## 7. Estructura
 
 ```
 datos/suite.json            Datos de la suite (placas KLP, valores, resultados esperados)
@@ -85,4 +106,6 @@ tests/ui/paginas/           Page Objects: LoginPage, BandejaPage, AvisoPage
 tests/apoyo/                Carga de datos y anotación de defectos
 exploracion/                Ejecución de los 15 casos de la Parte 1
 evidencias/parte1/          Reporte HTML y resultados de la Parte 1
+evidencias/defectos/        Script de reproducción y evidencia JSON de DEF-01 a DEF-05
+rendimiento/                Plan JMeter, datos, script de ejecución, resumen y resultados
 ```

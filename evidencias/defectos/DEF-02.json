@@ -1,0 +1,39 @@
+{
+  "fecha_ejecucion": "2026-12-03T18:54:07.023Z",
+  "base": "http://localhost:8080",
+  "pasos": [
+    {
+      "peticion": "GET /api/polizas/DFG456  (Authorization: Bearer <token de asesor1>)",
+      "status": 200,
+      "respuesta": {
+        "numero": "POL-AU-10044",
+        "placa": "DFG456",
+        "tipo_vehiculo": "AUTOMOVIL",
+        "marca": "Renault",
+        "linea": "Duster Intens",
+        "modelo": 2020,
+        "valor_asegurado": 48000000,
+        "vigencia_inicio": "2025-11-23",
+        "vigencia_fin": "2026-11-23",
+        "tomador": "Sandra Vélez Ochoa",
+        "documento_tomador": "******1198",
+        "colectiva": false
+      }
+    },
+    {
+      "peticion": "POST /api/reclamaciones  (Authorization: Bearer <token de asesor1>)",
+      "cuerpo": {
+        "placa": "DFG456",
+        "fecha_siniestro": "2026-11-23",
+        "tipo_evento": "CHOQUE",
+        "ciudad": "Bogotá",
+        "descripcion": "Choque leve en semáforo, daño en bómper.",
+        "telefono_contacto": "3001234567"
+      },
+      "status": 422,
+      "respuesta": {
+        "error": "La póliza POL-AU-10044 no estaba vigente en la fecha del siniestro"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "fecha_ejecucion": "2026-12-03T18:54:07.078Z",
+  "base": "http://localhost:8080",
+  "pasos": [
+    {
+      "peticion": "POST /api/reclamaciones  (Authorization: Bearer <token de asesor1>)",
+      "cuerpo": {
+        "placa": "KLP308",
+        "fecha_siniestro": "2026-12-03",
+        "tipo_evento": "CHOQUE",
+        "ciudad": "Bogotá",
+        "descripcion": "Choque leve en semáforo, daño en bómper.",
+        "telefono_contacto": "3001234567"
+      },
+      "status": 201,
+      "respuesta": {
+        "numero": "RC-001999",
+        "placa": "KLP308",
+        "poliza": "POL-AU-10208",
+        "fecha_siniestro": "2026-12-03",
+        "fecha_radicacion": "2026-12-03",
+        "tipo_evento": "CHOQUE",
+        "ciudad": "Bogotá",
+        "descripcion": "Choque leve en semáforo, daño en bómper.",
+        "telefono_contacto": "3001234567",
+        "estado": "RADICADA",
+        "extemporaneo": false,
+        "valor_estimado_reparacion": null,
+        "tipo_perdida": null,
+        "deducible": null,
+        "indemnizacion": null,
+        "motivo_objecion": null,
+        "radicada_por": "asesor1",
+        "historial": [
+          {
+            "estado": "RADICADA",
+            "usuario": "asesor1",
+            "fecha": "2026-12-03"
+          }
+        ]
+      }
+    },
+    {
+      "peticion": "PATCH /api/reclamaciones/RC-001999/estado  (Authorization: Bearer <token de auditor1>)",
+      "cuerpo": {
+        "estado": "DESISTIDA"
+      },
+      "status": 200,
+      "respuesta": {
+        "numero": "RC-001999",
+        "placa": "KLP308",
+        "poliza": "POL-AU-10208",
+        "fecha_siniestro": "2026-12-03",
+        "fecha_radicacion": "2026-12-03",
+        "tipo_evento": "CHOQUE",
+        "ciudad": "Bogotá",
+        "descripcion": "Choque leve en semáforo, daño en bómper.",
+        "telefono_contacto": "3001234567",
+        "estado": "DESISTIDA",
+        "extemporaneo": false,
+        "valor_estimado_reparacion": null,
+        "tipo_perdida": null,
+        "deducible": null,
+        "indemnizacion": null,
+        "motivo_objecion": null,
+        "radicada_por": "asesor1",
+        "historial": [
+          {
+            "estado": "RADICADA",
+            "usuario": "asesor1",
+            "fecha": "2026-12-03"
+          },
+          {
+            "estado": "DESISTIDA",
+            "usuario": "auditor1",
+            "fecha": "2026-12-03"
+          }
+        ]
+      }
+    }
+  ]
+}

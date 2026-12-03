@@ -1,0 +1,50 @@
+{
+  "fecha_ejecucion": "2026-12-03T18:54:07.228Z",
+  "base": "http://localhost:8080",
+  "pasos": [
+    {
+      "peticion": "PATCH /api/reclamaciones/RC-002002/estado  (Authorization: Bearer <token de analista1>)",
+      "cuerpo": {
+        "estado": "APROBADA",
+        "valor_estimado_reparacion": 45000000
+      },
+      "status": 200,
+      "respuesta": {
+        "numero": "RC-002002",
+        "placa": "KLP309",
+        "poliza": "POL-AU-10209",
+        "fecha_siniestro": "2026-12-03",
+        "fecha_radicacion": "2026-12-03",
+        "tipo_evento": "CHOQUE",
+        "ciudad": "Bogotá",
+        "descripcion": "Choque leve en semáforo, daño en bómper.",
+        "telefono_contacto": "3001234567",
+        "estado": "APROBADA",
+        "extemporaneo": false,
+        "valor_estimado_reparacion": 45000000,
+        "tipo_perdida": "PERDIDA_PARCIAL",
+        "deducible": 4500000,
+        "indemnizacion": 40500000,
+        "motivo_objecion": null,
+        "radicada_por": "asesor1",
+        "historial": [
+          {
+            "estado": "RADICADA",
+            "usuario": "asesor1",
+            "fecha": "2026-12-03"
+          },
+          {
+            "estado": "EN_ANALISIS",
+            "usuario": "analista1",
+            "fecha": "2026-12-03"
+          },
+          {
+            "estado": "APROBADA",
+            "usuario": "analista1",
+            "fecha": "2026-12-03"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "_nota": "Datos de la suite automatizada (Parte 2). Cada prueba tiene su propia placa KLP para poder correr en paralelo y repetirse sin reiniciar el contenedor. KLP308-KLP310 quedan libres para nuevos casos.",
+  "api": {
+    "API01_liquidacion": {
+      "placa": "KLP301",
+      "filas": [
+        { "valor": 45000000, "nombre": "= 75 % del valor asegurado", "status": 200, "tipo_perdida": "PERDIDA_TOTAL", "deducible": 6000000, "indemnizacion": 54000000, "defecto": "DEF-05" },
+        { "valor": 44999000, "nombre": "< 75 % del valor asegurado", "status": 200, "tipo_perdida": "PERDIDA_PARCIAL", "deducible": 4499900, "indemnizacion": 40499100 },
+        { "valor": 10000000, "nombre": "el deducible mínimo es 1 SMMLV", "status": 200, "tipo_perdida": "PERDIDA_PARCIAL", "deducible": 1500000, "indemnizacion": 8500000, "defecto": "DEF-04" },
+        { "valor": 1500000, "nombre": "no supera el deducible", "status": 422, "defecto": "DEF-04" }
+      ]
+    },
+    "API02_permisos": {
+      "placa": "KLP302",
+      "filas": [
+        { "usuario": "auditor1", "estado": "DESISTIDA", "status": 403, "defecto": "DEF-03" },
+        { "usuario": "auditor1", "estado": "EN_ANALISIS", "status": 403, "defecto": "DEF-03" },
+        { "usuario": "asesor1", "estado": "EN_ANALISIS", "status": 403 },
+        { "usuario": "asesor1", "estado": "DESISTIDA", "status": 200 }
+      ]
+    },
+    "API03_fechas": { "placa": "KLP303", "dias_atras_dentro_de_plazo": 31 },
+    "API04_extemporaneo": { "placa": "KLP304" }
+  },
+  "ui": {
+    "UI01_radicar": {
+      "placa": "KLP305",
+      "dias_habiles_atras": 4,
+      "tipo_evento": "CHOQUE",
+      "ciudad": "Medellín",
+      "descripcion": "Choque por alcance en semáforo, daño en bómper trasero.",
+      "telefono_contacto": "3104567890"
+    },
+    "UI02_aprobar": {
+      "placa": "KLP306",
+      "valor_estimado_reparacion": 20000000,
+      "indemnizacion_esperada": "$ 18.000.000"
+    },
+    "UI03_bandeja": {
+      "poliza_colectiva": "POL-FL-2290",
+      "total_poliza": 1500,
+      "placa_flota": "TDV001",
+      "total_placa": 25,
+      "filas_por_pagina": 20
+    },
+    "UI04_auditor": { "placa": "KLP307" }
+  }
+}

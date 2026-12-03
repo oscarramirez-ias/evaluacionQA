@@ -4,6 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=chromium",
+    "reporte": "playwright show-report",
     "parte1": "playwright test -c exploracion/playwright.config.ts"
   },
   "keywords": [],
